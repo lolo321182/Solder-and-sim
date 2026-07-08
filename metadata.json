@@ -1,0 +1,6 @@
+{
+  "name": "Soudure & Circuits Lab",
+  "description": "Simulateur réaliste de création de circuits électroniques et de soudure interactive, avec un workshop intégré pour publier et télécharger des créations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
